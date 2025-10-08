@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laporan Hutang - Flexible</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+  <div class="container">
+    <h1 class="judul">📊 Laporan Hutang (Flexible)</h1>
+
+    <input id="fileInput" type="file" accept=".json" class="file-input" />
+
+    <!-- Checkbox untuk memilih field -->
+    <div class="pilihan">
+      <label><input type="checkbox" value="jumlah_hutang" checked> jumlah_hutang</label>
+      <label><input type="checkbox" value="total_hutang"> total_hutang</label>
+      <label><input type="checkbox" value="berat_emas"> berat_emas</label>
+      <label><input type="checkbox" value="bunga"> bunga</label>
+      <label><input type="checkbox" value="total_bayar"> total_bayar</label>
+      <label><input type="checkbox" value="qty"> qty (jumlah barang)</label>
+    </div>
+
+    <button id="hitungBtn" class="btn-hitung">Hitung</button>
+
+    <div id="output" class="hasil"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

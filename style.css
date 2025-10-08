@@ -1,0 +1,90 @@
+.container {
+  max-width: 800px;
+  margin: 3rem auto;
+  background-color: #1f2937;
+  padding: 2rem;
+  border-radius: 1.25rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.judul {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  color: #facc15;
+  margin-bottom: 1.5rem;
+}
+
+.file-input {
+  display: block;
+  width: 100%;
+  margin-bottom: 1.5rem;
+  color: #d1d5db;
+  font-size: 0.9rem;
+  padding: 0.5rem;
+}
+
+.file-input::file-selector-button {
+  margin-right: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  background-color: #facc15;
+  color: #1f2937;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.file-input::file-selector-button:hover {
+  background-color: #fde047;
+}
+
+.pilihan {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.pilihan label {
+  background-color: #374151;
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pilihan label:hover {
+  background-color: #4b5563;
+}
+
+.btn-hitung {
+  background-color: #facc15;
+  color: #1f2937;
+  font-weight: 600;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.btn-hitung:hover {
+  background-color: #fde047;
+}
+
+.hasil {
+  font-size: 1.125rem;
+  background-color: #374151;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  line-height: 1.8;
+}
+
+.hasil span {
+  color: #facc15;
+  font-weight: 600;
+}
