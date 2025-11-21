@@ -92,6 +92,13 @@ main {
   font-size: 0.9rem;
 }
 
+.data-count {
+  margin-top: 8px;
+  color: #00ffc6;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
 fieldset {
   border: 1px solid #00ffc6;
   border-radius: 10px;
@@ -104,10 +111,64 @@ fieldset:hover {
   background: rgba(0, 255, 198, 0.05);
 }
 
+.legend-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 0;
+}
+
 legend {
   color: #00ffc6;
   font-weight: bold;
   padding: 0 8px;
+}
+
+.check-all-btn {
+  background: #00ffc6;
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.check-all-btn:hover {
+  background: #0affdb;
+  transform: scale(1.05);
+  box-shadow: 0 0 8px rgba(0, 255, 198, 0.6);
+}
+
+.reset-check-btn {
+  background: #ff4757;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.reset-check-btn:hover {
+  background: #ff3838;
+  transform: scale(1.05);
+  box-shadow: 0 0 8px rgba(255, 71, 87, 0.5);
 }
 
 .checkbox-group {
@@ -156,6 +217,27 @@ legend {
   background: #0affdb;
   transform: translateY(-1px);
   box-shadow: 0 0 18px rgba(0, 255, 198, 0.5);
+}
+
+.reset-btn {
+  display: block;
+  width: 100%;
+  background: #ff4757;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: all 0.25s;
+  box-shadow: 0 0 10px rgba(255, 71, 87, 0.3);
+}
+
+.reset-btn:hover {
+  background: #ff3838;
+  transform: translateY(-1px);
+  box-shadow: 0 0 18px rgba(255, 71, 87, 0.5);
 }
 
 .result-section {
