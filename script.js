@@ -75,8 +75,9 @@ function renderFieldSelection(structure) {
     legendContainer.classList.add("legend-container");
     
     const legend = document.createElement("legend");
+    legend.classList.add("legend-title");
     // Sembunyikan nama "default", tampilkan 📂 untuk table lainnya
-    legend.textContent = table === "default" ? "" : `📂 ${table}`;
+    legend.textContent = table === "default" ? "📊 Field numerik" : `📂 ${table}`;
     
     const checkAllBtn = document.createElement("button");
     checkAllBtn.classList.add("check-all-btn");
@@ -98,9 +99,13 @@ function renderFieldSelection(structure) {
       checkboxes.forEach(cb => cb.checked = false);
     };
     
+    const legendActions = document.createElement("div");
+    legendActions.classList.add("legend-actions");
+    legendActions.appendChild(checkAllBtn);
+    legendActions.appendChild(resetCheckBtn);
+
     legendContainer.appendChild(legend);
-    legendContainer.appendChild(checkAllBtn);
-    legendContainer.appendChild(resetCheckBtn);
+    legendContainer.appendChild(legendActions);
     fieldset.appendChild(legendContainer);
 
     const div = document.createElement("div");
